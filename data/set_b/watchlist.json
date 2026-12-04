@@ -1,16 +1,16 @@
 {
   "news_keywords": [
-    "NVIDIA earnings",
     "AI server demand",
+    "NVIDIA earnings",
     "TSMC capacity",
-    "Bitcoin rally",
-    "Semiconductor bottleneck"
+    "Semiconductor bottleneck",
+    "Bitcoin rally"
   ],
   "tickers": [
     "NVDA",
     "TSM",
     "AMD",
-    "IBIT",
-    "SPY"
+    "AVGO",
+    "IBIT"
   ]
 }
