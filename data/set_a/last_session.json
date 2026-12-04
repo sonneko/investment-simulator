@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-04T21:28:04.816887+09:00",
-  "session": 1,
-  "session_id": "47333895896",
-  "status": "ok",
-  "reasoning": "現在の市場データにおいて各保有資産（VTI, AGG, BND, GLD）の現在価格が取得できておらず、ポートフォリオ評価が不完全な状態です。また、直近のニュースでは米雇用統計発表やFOMCを控えて金利観測が交錯しており、不透明感が高い状況です。長期安定型投資の基本方針に従い、価格データが揃わない状態での過度な売買や急激なリバランスは避け、手数料コスト抑制および資本保全の観点から既存保有銘柄を維持（ホールド）し、現金の確保とマクロ経済指標の行方を見極めます。",
+  "timestamp": "2026-12-05T01:46:53.820066+09:00",
+  "session": 3,
+  "session_id": "47377822653",
+  "status": "error: DeadlineExceeded: 504 Deadline Exceeded",
+  "reasoning": "error: DeadlineExceeded: 504 Deadline Exceeded",
   "trades_executed": [],
-  "summary_for_report": "市場価格データの欠落と雇用統計・FOMC前の相場環境を鑑み、不要な売買を避け全銘柄ホールドとしました。十分なキャッシュを保持しつつ、次期指標発表後の金利および市場環境の変化を注視します。",
+  "summary_for_report": "APIエラーのためスキップ: error: DeadlineExceeded: 504 Deadline Exceeded",
   "portfolio_value": {
     "total_usd": 13153.08,
     "total_jpy": 0,
