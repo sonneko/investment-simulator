@@ -3,14 +3,14 @@
     "NVIDIA earnings",
     "AI server demand",
     "TSMC capacity",
-    "Semiconductor bottleneck",
-    "Bitcoin rally"
+    "Bitcoin rally",
+    "Semiconductor bottleneck"
   ],
   "tickers": [
     "NVDA",
-    "MSFT",
     "TSM",
     "AMD",
-    "SMCI"
+    "IBIT",
+    "SPY"
   ]
 }
