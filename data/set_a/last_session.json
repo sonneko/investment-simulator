@@ -1,26 +1,50 @@
 {
-  "timestamp": "2026-12-05T01:46:53.820066+09:00",
-  "session": 3,
-  "session_id": "47377822653",
-  "status": "error: DeadlineExceeded: 504 Deadline Exceeded",
-  "reasoning": "error: DeadlineExceeded: 504 Deadline Exceeded",
+  "timestamp": "2026-12-07T14:49:43.025598+09:00",
+  "session": 1,
+  "session_id": "47757879475",
+  "status": "error: DeadlineExceeded: 504 Deadline expired before operation could complete.",
+  "reasoning": "error: DeadlineExceeded: 504 Deadline expired before operation could complete.",
   "trades_executed": [],
-  "summary_for_report": "APIエラーのためスキップ: error: DeadlineExceeded: 504 Deadline Exceeded",
+  "summary_for_report": "APIエラーのためスキップ: error: DeadlineExceeded: 504 Deadline expired before operation could complete.",
   "portfolio_value": {
-    "total_usd": 13153.08,
+    "total_usd": 47509.18,
     "total_jpy": 0,
     "totals_by_currency": {
-      "USD": 13153.08,
+      "USD": 47509.18,
       "JPY": 0
     },
-    "complete": false,
-    "missing_tickers": [
-      "VTI",
-      "AGG",
-      "BND",
-      "GLD"
+    "complete": true,
+    "missing_tickers": [],
+    "breakdown": [
+      {
+        "ticker": "VTI",
+        "qty": 25.0,
+        "price": 359.9,
+        "value": 8997.5,
+        "currency": "USD"
+      },
+      {
+        "ticker": "AGG",
+        "qty": 98.0,
+        "price": 95.58,
+        "value": 9366.84,
+        "currency": "USD"
+      },
+      {
+        "ticker": "BND",
+        "qty": 113.0,
+        "price": 70.91,
+        "value": 8012.83,
+        "currency": "USD"
+      },
+      {
+        "ticker": "GLD",
+        "qty": 23.0,
+        "price": 346.91,
+        "value": 7978.93,
+        "currency": "USD"
+      }
     ],
-    "breakdown": [],
     "cash": {
       "USD": 13153.0844,
       "JPY": 0
@@ -28,16 +52,32 @@
   },
   "prices_snapshot": {
     "VTI": {
-      "error": "Too Many Requests. Rate limited. Try after a while."
+      "price": 359.9,
+      "change_pct": -1.36,
+      "currency": "USD",
+      "52w_high": 385.12,
+      "52w_low": 310.4
     },
     "AGG": {
-      "error": "Too Many Requests. Rate limited. Try after a while."
+      "price": 95.58,
+      "change_pct": 0.37,
+      "currency": "USD",
+      "52w_high": 101.46,
+      "52w_low": 93.84
     },
     "BND": {
-      "error": "Too Many Requests. Rate limited. Try after a while."
+      "price": 70.91,
+      "change_pct": 0.38,
+      "currency": "USD",
+      "52w_high": 75.23,
+      "52w_low": 69.65
     },
     "GLD": {
-      "error": "Too Many Requests. Rate limited. Try after a while."
+      "price": 346.91,
+      "change_pct": 1.19,
+      "currency": "USD",
+      "52w_high": 509.7,
+      "52w_low": 313.96
     }
   }
 }
