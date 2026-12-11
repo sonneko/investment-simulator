@@ -1,17 +1,16 @@
 {
   "news_keywords": [
-    "AI server demand",
-    "Semiconductor bottleneck",
-    "NVIDIA earnings",
-    "TSMC capacity",
-    "Bitcoin bottom"
+    "AI",
+    "Semiconductor",
+    "Earnings",
+    "GPU",
+    "Data Center"
   ],
   "tickers": [
     "NVDA",
     "TSM",
     "AMD",
-    "DELL",
-    "ASML",
-    "IBIT"
+    "MSFT",
+    "SPY"
   ]
 }
