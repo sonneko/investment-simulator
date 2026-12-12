@@ -1,16 +1,15 @@
 {
   "news_keywords": [
-    "インフレ",
-    "利下げ",
     "FOMC",
+    "米CPI",
     "長期金利",
+    "インフレ",
     "米雇用統計"
   ],
   "tickers": [
     "VTI",
     "AGG",
     "BND",
-    "GLD",
-    "BNDX"
+    "GLD"
   ]
 }
