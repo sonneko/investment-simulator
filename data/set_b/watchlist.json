@@ -2,15 +2,16 @@
   "news_keywords": [
     "AI",
     "Semiconductor",
-    "Earnings",
     "GPU",
-    "Data Center"
+    "Data Center",
+    "Earnings beat"
   ],
   "tickers": [
     "NVDA",
     "TSM",
-    "AMD",
     "MSFT",
+    "GOOGL",
+    "AMD",
     "SPY"
   ]
 }
